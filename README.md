@@ -114,6 +114,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2104-sum-of-subarray-ranges](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2256-minimum-average-difference/) | Medium |
 | [2270-number-of-ways-to-split-array](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2270-number-of-ways-to-split-array/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2747-count-zero-request-servers](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
@@ -295,6 +296,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1248-count-number-of-nice-subarrays](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
@@ -339,6 +341,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0067-add-binary](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0067-add-binary/) | Easy |
 | [0735-asteroid-collision](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0735-asteroid-collision/) | Medium |
 | [0946-validate-stack-sequences](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0946-validate-stack-sequences/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2974-minimum-number-game](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2974-minimum-number-game/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/3360-stone-removal-game/) | Easy |
