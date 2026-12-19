@@ -131,6 +131,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3142-check-if-grid-satisfies-conditions](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/3142-check-if-grid-satisfies-conditions/) | Easy |
+| [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/3147-taking-maximum-energy-from-the-mystic-dungeon/) | Medium |
 | [3238-find-the-number-of-winning-players](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/3238-find-the-number-of-winning-players/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
@@ -237,6 +238,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2055-plates-between-candles](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2055-plates-between-candles/) | Medium |
 | [2256-minimum-average-difference](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2256-minimum-average-difference/) | Medium |
 | [2270-number-of-ways-to-split-array](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2270-number-of-ways-to-split-array/) | Medium |
+| [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/3147-taking-maximum-energy-from-the-mystic-dungeon/) | Medium |
 | [3904-smallest-stable-index-ii](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/3904-smallest-stable-index-ii/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -273,6 +275,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0877-stone-game](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0877-stone-game/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/3147-taking-maximum-energy-from-the-mystic-dungeon/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
