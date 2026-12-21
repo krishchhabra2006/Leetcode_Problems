@@ -116,6 +116,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/1901-find-a-peak-element-ii/) | Medium |
+| [1953-maximum-number-of-weeks-for-which-you-can-work](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/1953-maximum-number-of-weeks-for-which-you-can-work/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2055-plates-between-candles](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2055-plates-between-candles/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
@@ -297,6 +298,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0860-lemonade-change](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0860-lemonade-change/) | Easy |
 | [1402-reducing-dishes](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/1402-reducing-dishes/) | Hard |
 | [1927-sum-game](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/1927-sum-game/) | Medium |
+| [1953-maximum-number-of-weeks-for-which-you-can-work](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/1953-maximum-number-of-weeks-for-which-you-can-work/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
