@@ -76,6 +76,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0055-jump-game](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0055-jump-game/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0078-subsets](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0079-word-search/) | Medium |
 | [0137-single-number-ii](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0137-single-number-ii/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0162-find-peak-element](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0162-find-peak-element/) | Medium |
@@ -182,6 +183,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0017-letter-combinations-of-a-phone-number](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0039-combination-sum](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0039-combination-sum/) | Medium |
 | [0078-subsets](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0079-word-search/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0401-binary-watch](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0401-binary-watch/) | Easy |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
@@ -193,6 +195,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0017-letter-combinations-of-a-phone-number](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0020-valid-parentheses/) | Easy |
 | [0067-add-binary](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0067-add-binary/) | Easy |
+| [0079-word-search](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0079-word-search/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0179-largest-number](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0179-largest-number/) | Medium |
 | [0402-remove-k-digits](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0402-remove-k-digits/) | Medium |
@@ -449,6 +452,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0074-search-a-2d-matrix](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0079-word-search](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0079-word-search/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [3142-check-if-grid-satisfies-conditions](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/3142-check-if-grid-satisfies-conditions/) | Easy |
@@ -516,6 +520,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0079-word-search/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
