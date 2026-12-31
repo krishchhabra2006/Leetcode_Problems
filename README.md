@@ -539,4 +539,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/krishchhabra2006/Leetcode_Problems/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
